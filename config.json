@@ -27,8 +27,8 @@
   "book_url": "https://quinta-yoshicat.github.io/livro-da-quinta/",
   "images": {
     "logo": "logo.png",
-    "hero": "hero.png",
-    "lore": "lore.png"
+    "hero": "hero.jpg",
+    "lore": "lore.jpg"
   },
   "lore": {
     "pt": [
@@ -72,27 +72,27 @@
     "text": {
       "pt": [
         "O Moscatel de Setúbal é um vinho licoroso (fortificado) da Península de Setúbal, com Denominação de Origem Controlada, feito sobretudo com uvas Moscatel de Setúbal e Moscatel Roxo. Doce, aromático e com notas de passa, caramelo e frutos secos, melhora com os anos em madeira.",
-        "Quer saber mais? Lê o artigo na Wikipédia."
+        "Quer saber mais? Consulta a Wikipédia (em inglês) e o site Vinhos de Setúbal."
       ],
       "en": [
         "Moscatel de Setúbal is a fortified wine from the Setúbal Peninsula in Portugal, with a protected designation of origin, made mainly from Muscat of Alexandria (Moscatel de Setúbal) and Moscatel Roxo grapes. Sweet and aromatic, with notes of raisin, caramel and nuts, it gets better with age in wood.",
-        "Want to know more? Read the Wikipedia article."
+        "Want to know more? Check Wikipedia and the Vinhos de Setúbal website."
       ]
     },
     "links": [
       {
         "label": {
-          "pt": "📖 Wikipédia (Português)",
-          "en": "📖 Wikipedia (Portuguese)"
+          "pt": "📖 Wikipédia (em inglês)",
+          "en": "📖 Wikipedia"
         },
-        "url": "https://pt.wikipedia.org/wiki/Moscatel_de_Set%C3%BAbal"
+        "url": "https://en.wikipedia.org/wiki/Set%C3%BAbal_DOC"
       },
       {
         "label": {
-          "pt": "📖 Wikipédia (Inglês)",
-          "en": "📖 Wikipedia (English)"
+          "pt": "🍇 Vinhos de Setúbal – Origem",
+          "en": "🍇 Vinhos de Setúbal – Origin"
         },
-        "url": "https://en.wikipedia.org/wiki/Set%C3%BAbal_DOC"
+        "url": "https://vinhosdesetubal.pt/en/moscatel-de-setubal/origin/"
       }
     ]
   }

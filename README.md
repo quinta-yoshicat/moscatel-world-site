@@ -24,7 +24,7 @@ Feita a partir de um modelo reutilizável (o mesmo do site Yoshi_Cat). Site bili
 | `template.html` | O desenho da página (modelo comum a todos os tokens). |
 | `build.py` | Junta `template.html` + `config.json` e gera `index.html`. |
 | `examples/yoshicat.json` | Configuração do site Yoshi_Cat, como exemplo. |
-| `logo.png`, `hero.png`, `lore.png` | Imagens (logo, imagem principal, imagem da lenda). |
+| `logo.png`, `hero.jpg`, `lore.jpg` | Imagens (logo, imagem principal, imagem da lenda). |
 
 ## Como criar um site para outro token
 1. Cria um repositório novo e copia estes ficheiros.
@@ -39,4 +39,4 @@ e, se o gráfico estiver disponível, preenche `chart_url`. Depois corre `python
 ## Idiomas (PT / EN)
 O site abre no idioma do browser e tem um botão **EN/PT** no topo. Os textos comuns estão em `build.py` (dicionário `UI`);
 os textos do token (subtítulo, apresentação, lenda, etc.) estão em `config.json` com a forma `{"pt": "...", "en": "..."}`.
-A secção "Sobre o Moscatel de Setúbal" (com links da Wikipédia em PT e EN) é opcional: vem do bloco `about` do `config.json`.
+A secção "Sobre o Moscatel de Setúbal" (com links da Wikipédia e do site Vinhos de Setúbal) é opcional: vem do bloco `about` do `config.json`.
