@@ -28,7 +28,8 @@
   "images": {
     "logo": "logo.png",
     "hero": "hero.jpg",
-    "lore": "lore.jpg"
+    "lore": "lore.jpg",
+    "about": "about.jpg"
   },
   "lore": {
     "pt": [
