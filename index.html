@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$MOSCATEL – Moscatel de Setúbal | O Néctar Dourado da Quinta de Setúbal</title>
+    <meta name="description" content="Moscatel de Setúbal ($MOSCATEL): o néctar dourado da Quinta do Yoshi_Cat, na World Chain.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="$MOSCATEL – Moscatel de Setúbal">
+  <meta property="og:description" content="Moscatel de Setúbal ($MOSCATEL): o néctar dourado da Quinta do Yoshi_Cat, na World Chain.">
+  <meta property="og:image" content="hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Rye&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============ VARIÁVEIS & BASE ============ */
+    :root {
+      --bg: #1a110a;
+      --bg-alt: #2a1a0f;
+      --text: #f4e4c1;
+      --red: #8b0000;
+      --gold: #d4af37;
+      --wood: #5a3a1f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Lato', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    h1, h2, h3 { font-family: 'Rye', serif; font-weight: 400; color: var(--gold); line-height: 1.15; }
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 1.25rem; }
+    section { padding: 3.5rem 0; }
+    .section-title {
+      text-align: center;
+      font-size: clamp(1.7rem, 6vw, 2.8rem);
+      margin-bottom: 2rem;
+      text-shadow: 2px 2px 0 #000;
+    }
+
+    /* ============ HEADER ============ */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(26, 17, 10, .95);
+      border-bottom: 3px solid var(--gold);
+      backdrop-filter: blur(6px);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .5rem 0; flex-wrap: wrap; }
+    .nav img { height: 56px; width: auto; border-radius: 6px; }
+    .nav ul { display: flex; gap: 1.1rem; list-style: none; }
+    .nav a { font-weight: 700; text-transform: uppercase; font-size: .85rem; letter-spacing: 1px; transition: color .2s; }
+    .nav a:hover { color: var(--gold); }
+
+    /* ============ BOTÕES ============ */
+    .btn {
+      display: inline-block;
+      background: var(--red);
+      color: var(--text);
+      font-family: 'Rye', serif;
+      font-size: 1.2rem;
+      padding: .9rem 2rem;
+      border: 3px solid var(--gold);
+      border-radius: 8px;
+      box-shadow: 0 5px 0 #4a0000, 0 8px 18px rgba(0,0,0,.5);
+      cursor: pointer;
+      transition: transform .15s, box-shadow .15s, background .2s, color .2s;
+    }
+    .btn:hover { background: var(--gold); color: #1a110a; transform: translateY(-3px); box-shadow: 0 8px 0 #7a5f10, 0 12px 22px rgba(0,0,0,.6); }
+    .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #4a0000; }
+
+    .btn-alt { background: transparent; color: var(--gold); font-size: 1rem; margin-left: .5rem; box-shadow: none; }
+    @media (max-width: 480px) { .btn-alt { margin: .8rem 0 0; } }
+
+    .book-btn { display: block; width: 100%; max-width: 480px; margin: 1.5rem auto 0; text-align: center; font-size: 1.05rem; }
+
+    /* ============ HERO ============ */
+    .hero {
+      background: radial-gradient(circle at 70% 30%, #3a2413 0%, var(--bg) 65%);
+    }
+    .hero .container { display: grid; gap: 2rem; align-items: center; }
+    .hero h1 { font-size: clamp(2.6rem, 12vw, 5rem); text-shadow: 3px 3px 0 #000; }
+    .hero .sub { font-family: 'Rye', serif; color: var(--text); font-size: clamp(1rem, 4vw, 1.4rem); margin: .6rem 0 1rem; }
+    .hero p { margin-bottom: 1.5rem; max-width: 520px; }
+    .hero-img img {
+      margin: 0 auto; width: 100%; max-width: 480px;
+      border: 4px solid var(--wood); border-radius: 14px;
+      box-shadow: 0 0 40px rgba(212,175,55,.25);
+    }
+
+    /* Caixa do contrato */
+    .contract {
+      margin-top: 1.5rem;
+      display: inline-flex; align-items: center; gap: .75rem; flex-wrap: wrap;
+      background: #0e0905;
+      border: 2px dashed var(--gold);
+      border-radius: 8px;
+      padding: .6rem .9rem;
+    }
+    .contract .label { font-size: .75rem; text-transform: uppercase; letter-spacing: 1px; opacity: .7; }
+    .contract code { font-family: monospace; font-size: 1.05rem; color: var(--gold); }
+    .copy-btn {
+      background: var(--gold); color: #1a110a; border: none; border-radius: 5px;
+      font-family: 'Lato', sans-serif; font-weight: 700; padding: .4rem .9rem; cursor: pointer;
+      transition: background .2s, transform .1s;
+    }
+    .copy-btn:hover { background: #f0cd55; }
+    .copy-btn:active { transform: scale(.95); }
+
+    /* ============ GRÁFICO ============ */
+    .chart-frame { margin-bottom: 1.5rem;
+      border: 8px solid var(--wood);
+      outline: 3px solid var(--gold);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 10px 30px rgba(0,0,0,.6);
+    }
+    .chart-frame iframe { display: block; width: 100%; height: 380px; border: 0; }
+    .chart-note { text-align: center; margin-top: 1rem; font-size: .9rem; opacity: .85; }
+    .chart-note a { color: var(--gold); text-decoration: underline; }
+
+    /* Cartão de links (substitui o iframe) */
+    .info-card { background: linear-gradient(160deg,#3b2412,#24150b); border: 4px solid var(--wood); outline: 2px solid var(--gold); border-radius: 12px; padding: 1.5rem; text-align: center; }
+    .info-label { text-transform: uppercase; letter-spacing: 1px; font-size: .8rem; opacity: .8; margin-bottom: .6rem; }
+    .contract.full { justify-content: center; max-width: 100%; margin-top: 0; }
+    .contract.full code { word-break: break-all; font-size: .9rem; }
+    .links { display: grid; grid-template-columns: repeat(2, 1fr); gap: .9rem; margin-top: 1.5rem; }
+    .links a { display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: 1rem .5rem; border: 2px solid var(--wood); border-radius: 10px; background: #1a110a; font-weight: 700; transition: transform .2s, border-color .2s; }
+    .links a:hover { transform: translateY(-4px); border-color: var(--gold); color: var(--gold); }
+    .links a span { font-size: 1.8rem; }
+    .links small { font-weight: 400; opacity: .7; }
+    @media (min-width: 900px) { .links { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); } }
+
+    /* ============ COMO COMPRAR ============ */
+    .how { background: var(--bg-alt); border-top: 3px solid var(--wood); border-bottom: 3px solid var(--wood); }
+    .cards { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+    .card {
+      background: linear-gradient(160deg, #3b2412, #24150b);
+      border: 2px solid var(--wood);
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-align: center;
+      position: relative;
+      transition: transform .2s, border-color .2s;
+    }
+    .card:hover { transform: translateY(-6px); border-color: var(--gold); }
+    .card .num {
+      position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+      background: var(--red); color: var(--text); border: 2px solid var(--gold);
+      width: 30px; height: 30px; border-radius: 50%; line-height: 26px; font-weight: 700;
+    }
+    .card .icon { font-size: 2.6rem; margin-bottom: .5rem; }
+    .card h3 { font-size: 1.2rem; margin-bottom: .5rem; }
+
+    /* ============ LENDA ============ */
+    .lore .container { display: grid; gap: 2rem; align-items: center; }
+    .lore-img img { border: 6px solid var(--wood); border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.6); margin: 0 auto; }
+    .lore h2 { font-size: clamp(1.7rem, 6vw, 2.6rem); margin-bottom: 1rem; }
+    .lore p { margin-bottom: 1rem; }
+    .lore strong { color: var(--gold); }
+
+    /* ============ FOOTER ============ */
+    footer { background: #0e0905; border-top: 3px solid var(--gold); padding: 2.5rem 0 1.5rem; text-align: center; }
+    .socials { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    .socials a {
+      padding: .5rem 1.2rem; border: 2px solid var(--gold); border-radius: 6px;
+      font-weight: 700; transition: background .2s, color .2s;
+    }
+    .socials a:hover { background: var(--gold); color: #1a110a; }
+    .disclaimer { max-width: 700px; margin: 0 auto 1rem; font-size: .85rem; opacity: .75; border-top: 1px solid var(--wood); padding-top: 1rem; }
+    .copy { font-size: .75rem; opacity: .5; }
+
+    /* ============ DESKTOP (mobile first → cresce) ============ */
+    @media (min-width: 600px) {
+      .cards { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 900px) {
+      section { padding: 5rem 0; }
+      .hero .container, .lore .container { grid-template-columns: 1fr 1fr; gap: 3rem; }
+      .cards { grid-template-columns: repeat(4, 1fr); }
+      .chart-frame iframe { height: 520px; }
+    }
+    @media (max-width: 480px) {
+      .nav { justify-content: center; }
+      .btn { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header>
+    <div class="container nav">
+      <a href="#topo"><img src="logo.png" alt="Logotipo Moscatel de Setúbal"></a>
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#como-comprar">Como Comprar</a></li>
+          <li><a href="#grafico">Gráfico</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="sobre">
+      <div class="container">
+        <div class="hero-text">
+          <h1>MOSCATEL DE SETÚBAL</h1>
+          <p class="sub">O Néctar Dourado da Quinta de Setúbal</p>
+          <p>Das cepas da Quinta de Setúbal nasce o néctar mais dourado da World Chain. Junta-te ao bando do Yoshi_Cat, enche o copo e brinda ao melhor Moscatel do mercado.</p>
+          <a class="btn" href="https://app.uniswap.org/explore/tokens/worldchain/0xd9d3c9c6784daaee39909b9067f4fcb7156b1b7c?utm_source=share-tdp&utm_medium=mobile" target="_blank" rel="noopener noreferrer">COMPRAR $MOSCATEL</a>
+          <a class="btn btn-alt" href="https://worldcoin.org/mini-app?app_id=app_0d4b759921490adc1f2bd569fda9b53a&app_mode=mini-app" target="_blank" rel="noopener noreferrer">🌍 ABRIR MINI-APP</a>
+
+          <!-- Caixa do contrato -->
+          <div>
+            <div class="contract">
+              <span class="label">Contrato</span>
+              <code title="0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C">0xD9D...1B7C</code>
+              <button class="copy-btn" id="copyBtn" type="button">Copiar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-img">
+          <img src="hero.png" alt="Moscatel de Setúbal">
+          <a class="btn book-btn" href="https://quinta-yoshicat.github.io/livro-da-quinta/" target="_blank" rel="noopener noreferrer">📖 O LIVRO DA QUINTA</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GRÁFICO ============ -->
+    <section id="grafico">
+      <div class="container">
+        <h2 class="section-title">O Néctar está a Fermentar</h2>
+        
+        <div class="info-card">
+          <p class="info-label">Contrato do token ($MOSCATEL · World Chain)</p>
+          <div class="contract full">
+            <code>0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C</code>
+            <button class="copy-btn" type="button">Copiar</button>
+          </div>
+
+          <div class="links">
+            <a href="https://worldscan.org/token/0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C" target="_blank" rel="noopener noreferrer">
+              <span>🔎</span> Explorador<small>Worldscan</small></a>
+            <a href="https://worldchain-mainnet.explorer.alchemy.com/token/0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C?tab=holders" target="_blank" rel="noopener noreferrer">
+              <span>👥</span> Holders<small>Explorer Alchemy</small></a>
+            
+            <a href="https://worldscan.org/token/0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C" target="_blank" rel="noopener noreferrer">
+              <span>🔎</span> Explorador<small>Worldscan</small></a>
+            <a href="https://worldchain-mainnet.explorer.alchemy.com/token/0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C?tab=holders" target="_blank" rel="noopener noreferrer">
+              <span>👥</span> Holders<small>Explorer Alchemy</small></a>
+            <a href="https://app.uniswap.org/explore/tokens/worldchain/0xd9d3c9c6784daaee39909b9067f4fcb7156b1b7c?utm_source=share-tdp&utm_medium=mobile" target="_blank" rel="noopener noreferrer">
+              <span>🦄</span> Token<small>Uniswap</small></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO COMPRAR ============ -->
+    <section class="how" id="como-comprar">
+      <div class="container">
+        <h2 class="section-title">Como Provar o Moscatel</h2>
+        <div class="cards">
+          <article class="card"><span class="num">1</span>
+            <div class="icon">🦊</div>
+            <h3>Prepara a Carteira</h3>
+            <p>Instala a MetaMask ou Rabby.</p>
+          </article>
+          <article class="card"><span class="num">2</span>
+            <div class="icon">⛽</div>
+            <h3>Adiciona a Rede</h3>
+            <p>Muda para a rede World Chain.</p>
+          </article>
+          <article class="card"><span class="num">3</span>
+            <div class="icon">🔄</div>
+            <h3>Carrega o Ouro</h3>
+            <p>Adquire ETH na World Chain.</p>
+          </article>
+          <article class="card"><span class="num">4</span>
+            <div class="icon">🛡️</div>
+            <h3>Faz a Troca</h3>
+            <p>Usa o link da Uniswap e troca por $MOSCATEL.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ A LENDA ============ -->
+    <section class="lore" id="lenda">
+      <div class="container">
+        <div class="lore-img">
+          <img src="lore.png" alt="Moscatel de Setúbal – A Lenda">
+        </div>
+        <div>
+          <h2>A Lenda</h2>
+          <p>Dizem as más-línguas que, nas encostas de Setúbal, cada cacho de uva Moscatel guarda uma gota de ouro líquido. Quem manda na quinta? O <strong>Yoshi_Cat</strong>, claro, que prova cada pipa antes de a deixar sair da adega.</p>
+          <p>Durante anos, o segredo do <strong>Moscatel de Setúbal</strong> ficou fechado a sete chaves, longe dos olhos dos porcos aldrabões. Agora a adega abriu as portas à World Chain e o néctar corre para quem tiver coragem de o provar.</p>
+          <p>Brinda connosco com <strong>$MOSCATEL</strong>. Bebe com moderação, que o gato fica a vigiar.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="socials">
+        <a href="https://x.com/fygmocripto" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://t.me/YoshiCatQuintaCanal" target="_blank" rel="noopener noreferrer">Telegram (Canal)</a>
+        <a href="https://t.me/Yoshi_Cat_Quinta" target="_blank" rel="noopener noreferrer">Telegram (Perfil)</a>
+        <a href="https://discord.gg/EUCR9fTBNT" target="_blank" rel="noopener noreferrer">Discord</a>
+      </div>
+      <p class="disclaimer">
+        <strong>Aviso:</strong> Este token é apenas para fins de entretenimento. Não é aconselhamento
+        financeiro. Faz a tua própria pesquisa (DYOR).
+      </p>
+      <p class="copy">© 2026 Moscatel de Setúbal – Quinta de Produção de Moscatel de Setúbal</p>
+    </div>
+  </footer>
+
+  <script>
+    // ============ COPIAR CONTRATO ============
+    const CONTRACT = '0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C';
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(CONTRACT);
+        } catch (err) {
+          // Fallback para contextos sem clipboard API
+          const ta = document.createElement('textarea');
+          ta.value = CONTRACT;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        }
+        btn.textContent = 'Copiado!';
+        setTimeout(() => (btn.textContent = 'Copiar'), 2000);
+      });
+    });
+  </script>
+</body>
+</html>
