@@ -5,7 +5,7 @@
     "pt": "O Néctar Dourado da Quinta de Setúbal",
     "en": "The Golden Nectar of the Setúbal Farm"
   },
-  "og_desc": "Moscatel de Setúbal ($MOSCATEL): o néctar dourado da Quinta do Yoshi_Cat, na World Chain. · The golden nectar of Yoshi_Cat's farm, on World Chain.",
+  "og_desc": "Moscatel de Setúbal ($MOSCATEL): o néctar dourado da Quinta do Yoshi_Cat, na World Chain e na Robinhood Chain. · The golden nectar of Yoshi_Cat's farm.",
   "blurb": {
     "pt": "Das cepas da Quinta de Setúbal nasce o néctar mais dourado da World Chain. Junta-te ao bando do Yoshi_Cat, enche o copo e brinda ao melhor Moscatel do mercado.",
     "en": "From the vines of the Setúbal farm comes the most golden nectar on World Chain. Join Yoshi_Cat's gang, fill your glass and toast the finest Moscatel on the market."
@@ -97,5 +97,28 @@
       }
     ]
   },
-  "site_url": "https://quinta-yoshicat.github.io/moscatel-world-site/"
+  "site_url": "https://quinta-yoshicat.github.io/moscatel-world-site/",
+  "chains": [
+    {
+      "key": "world",
+      "label": "World Chain",
+      "contract": "0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C",
+      "buy_url": "https://app.uniswap.org/explore/tokens/worldchain/0xd9d3c9c6784daaee39909b9067f4fcb7156b1b7c?utm_source=share-tdp&utm_medium=mobile",
+      "uniswap_url": "https://app.uniswap.org/explore/tokens/worldchain/0xd9d3c9c6784daaee39909b9067f4fcb7156b1b7c?utm_source=share-tdp&utm_medium=mobile",
+      "uniswap_label": "token",
+      "chart_url": ""
+    },
+    {
+      "key": "robinhood",
+      "label": "Robinhood Chain",
+      "dex": "Noxa",
+      "contract": "0xef9ab4ea07335303e7da81fd8b2e4fb278ef722c",
+      "buy_url": "https://noxa.io/robinhood/token/0xef9ab4ea07335303e7da81fd8b2e4fb278ef722c",
+      "info_url": "https://noxa.io/robinhood/token/0xef9ab4ea07335303e7da81fd8b2e4fb278ef722c",
+      "info_name": "Noxa",
+      "chart_url": "",
+      "explorer_url": "https://robinhoodchain.blockscout.com/address/0xef9ab4ea07335303e7da81fd8b2e4fb278ef722c",
+      "explorer_name": "Blockscout"
+    }
+  ]
 }
