@@ -1,7 +1,7 @@
 # Moscatel de Setúbal ($MOSCATEL) – Website (World Chain)
 
 Landing page single-page do token **Moscatel de Setúbal** na rede **World Chain**.
-Feita a partir de um modelo reutilizável (o mesmo do site Yoshi_Cat).
+Feita a partir de um modelo reutilizável (o mesmo do site Yoshi_Cat). Site bilingue PT/EN, com botão de idioma.
 
 ## Links
 - **Contrato:** `0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C`
@@ -35,3 +35,8 @@ Feita a partir de um modelo reutilizável (o mesmo do site Yoshi_Cat).
 ## Quando houver pool
 Em `config.json`, preenche `buy_url` e `uniswap_url` com o link da pool, muda `uniswap_label` para `"Pool"`
 e, se o gráfico estiver disponível, preenche `chart_url`. Depois corre `python3 build.py`.
+
+## Idiomas (PT / EN)
+O site abre no idioma do browser e tem um botão **EN/PT** no topo. Os textos comuns estão em `build.py` (dicionário `UI`);
+os textos do token (subtítulo, apresentação, lenda, etc.) estão em `config.json` com a forma `{"pt": "...", "en": "..."}`.
+A secção "Sobre o Moscatel de Setúbal" (com links da Wikipédia em PT e EN) é opcional: vem do bloco `about` do `config.json`.

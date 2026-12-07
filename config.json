@@ -1,29 +1,99 @@
 {
   "name": "Moscatel de Setúbal",
   "ticker": "$MOSCATEL",
-  "subtitle": "O Néctar Dourado da Quinta de Setúbal",
-  "og_desc": "Moscatel de Setúbal ($MOSCATEL): o néctar dourado da Quinta do Yoshi_Cat, na World Chain.",
-  "blurb": "Das cepas da Quinta de Setúbal nasce o néctar mais dourado da World Chain. Junta-te ao bando do Yoshi_Cat, enche o copo e brinda ao melhor Moscatel do mercado.",
+  "subtitle": {
+    "pt": "O Néctar Dourado da Quinta de Setúbal",
+    "en": "The Golden Nectar of the Setúbal Farm"
+  },
+  "og_desc": "Moscatel de Setúbal ($MOSCATEL): o néctar dourado da Quinta do Yoshi_Cat, na World Chain. · The golden nectar of Yoshi_Cat's farm, on World Chain.",
+  "blurb": {
+    "pt": "Das cepas da Quinta de Setúbal nasce o néctar mais dourado da World Chain. Junta-te ao bando do Yoshi_Cat, enche o copo e brinda ao melhor Moscatel do mercado.",
+    "en": "From the vines of the Setúbal farm comes the most golden nectar on World Chain. Join Yoshi_Cat's gang, fill your glass and toast the finest Moscatel on the market."
+  },
   "contract": "0xD9D3c9c6784DaAEe39909b9067F4FCb7156B1B7C",
   "buy_url": "https://app.uniswap.org/explore/tokens/worldchain/0xd9d3c9c6784daaee39909b9067f4fcb7156b1b7c?utm_source=share-tdp&utm_medium=mobile",
   "uniswap_url": "https://app.uniswap.org/explore/tokens/worldchain/0xd9d3c9c6784daaee39909b9067f4fcb7156b1b7c?utm_source=share-tdp&utm_medium=mobile",
-  "uniswap_label": "Token",
+  "uniswap_label": "token",
   "chart_url": "",
-  "chart_title": "O Néctar está a Fermentar",
-  "how_title": "Como Provar o Moscatel",
+  "chart_title": {
+    "pt": "O Néctar está a Fermentar",
+    "en": "The Nectar Is Fermenting"
+  },
+  "how_title": {
+    "pt": "Como Provar o Moscatel",
+    "en": "How to Taste the Moscatel"
+  },
   "miniapp_url": "https://worldcoin.org/mini-app?app_id=app_0d4b759921490adc1f2bd569fda9b53a&app_mode=mini-app",
   "book_url": "https://quinta-yoshicat.github.io/livro-da-quinta/",
-  "images": { "logo": "logo.png", "hero": "hero.png", "lore": "lore.png" },
-  "lore": [
-    "Dizem as más-línguas que, nas encostas de Setúbal, cada cacho de uva Moscatel guarda uma gota de ouro líquido. Quem manda na quinta? O <strong>Yoshi_Cat</strong>, claro, que prova cada pipa antes de a deixar sair da adega.",
-    "Durante anos, o segredo do <strong>Moscatel de Setúbal</strong> ficou fechado a sete chaves, longe dos olhos dos porcos aldrabões. Agora a adega abriu as portas à World Chain e o néctar corre para quem tiver coragem de o provar.",
-    "Brinda connosco com <strong>$MOSCATEL</strong>. Bebe com moderação, que o gato fica a vigiar."
-  ],
-  "footer_note": "Quinta de Produção de Moscatel de Setúbal",
+  "images": {
+    "logo": "logo.png",
+    "hero": "hero.png",
+    "lore": "lore.png"
+  },
+  "lore": {
+    "pt": [
+      "Dizem as más-línguas que, nas encostas de Setúbal, cada cacho de uva Moscatel guarda uma gota de ouro líquido. Quem manda na quinta? O <strong>Yoshi_Cat</strong>, claro, que prova cada pipa antes de a deixar sair da adega.",
+      "Durante anos, o segredo do <strong>Moscatel de Setúbal</strong> ficou fechado a sete chaves, longe dos olhos dos porcos aldrabões. Agora a adega abriu as portas à World Chain e o néctar corre para quem tiver coragem de o provar.",
+      "Brinda connosco com <strong>$MOSCATEL</strong>. Bebe com moderação, que o gato fica a vigiar."
+    ],
+    "en": [
+      "Rumour has it that on the slopes of Setúbal, every bunch of Moscatel grapes holds a drop of liquid gold. Who runs the farm? <strong>Yoshi_Cat</strong>, of course, who tastes every barrel before it leaves the cellar.",
+      "For years, the secret of <strong>Moscatel de Setúbal</strong> was locked away, far from the eyes of the crooked pigs. Now the cellar has opened its doors to World Chain and the nectar flows to anyone brave enough to taste it.",
+      "Raise a glass with <strong>$MOSCATEL</strong>. Drink responsibly, the cat is watching."
+    ]
+  },
+  "footer_note": {
+    "pt": "Quinta de Produção de Moscatel de Setúbal",
+    "en": "Moscatel de Setúbal Production Farm"
+  },
   "socials": [
-    ["X / Twitter", "https://x.com/fygmocripto"],
-    ["Telegram (Canal)", "https://t.me/YoshiCatQuintaCanal"],
-    ["Telegram (Perfil)", "https://t.me/Yoshi_Cat_Quinta"],
-    ["Discord", "https://discord.gg/EUCR9fTBNT"]
-  ]
+    [
+      "X / Twitter",
+      "https://x.com/fygmocripto"
+    ],
+    [
+      "Telegram (Canal)",
+      "https://t.me/YoshiCatQuintaCanal"
+    ],
+    [
+      "Telegram (Perfil)",
+      "https://t.me/Yoshi_Cat_Quinta"
+    ],
+    [
+      "Discord",
+      "https://discord.gg/EUCR9fTBNT"
+    ]
+  ],
+  "about": {
+    "title": {
+      "pt": "Sobre o Moscatel de Setúbal",
+      "en": "About Moscatel de Setúbal"
+    },
+    "text": {
+      "pt": [
+        "O Moscatel de Setúbal é um vinho licoroso (fortificado) da Península de Setúbal, com Denominação de Origem Controlada, feito sobretudo com uvas Moscatel de Setúbal e Moscatel Roxo. Doce, aromático e com notas de passa, caramelo e frutos secos, melhora com os anos em madeira.",
+        "Quer saber mais? Lê o artigo na Wikipédia."
+      ],
+      "en": [
+        "Moscatel de Setúbal is a fortified wine from the Setúbal Peninsula in Portugal, with a protected designation of origin, made mainly from Muscat of Alexandria (Moscatel de Setúbal) and Moscatel Roxo grapes. Sweet and aromatic, with notes of raisin, caramel and nuts, it gets better with age in wood.",
+        "Want to know more? Read the Wikipedia article."
+      ]
+    },
+    "links": [
+      {
+        "label": {
+          "pt": "📖 Wikipédia (Português)",
+          "en": "📖 Wikipedia (Portuguese)"
+        },
+        "url": "https://pt.wikipedia.org/wiki/Moscatel_de_Set%C3%BAbal"
+      },
+      {
+        "label": {
+          "pt": "📖 Wikipédia (Inglês)",
+          "en": "📖 Wikipedia (English)"
+        },
+        "url": "https://en.wikipedia.org/wiki/Set%C3%BAbal_DOC"
+      }
+    ]
+  }
 }
