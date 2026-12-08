@@ -5,7 +5,7 @@
     "pt": "O Néctar Dourado da Quinta de Setúbal",
     "en": "The Golden Nectar of the Setúbal Farm"
   },
-  "og_desc": "Moscatel de Setúbal ($MOSCATEL): o néctar dourado da Quinta do Yoshi_Cat, na World Chain e na Robinhood Chain. · The golden nectar of Yoshi_Cat's farm.",
+  "og_desc": "Moscatel de Setúbal ($MOSCATEL): o néctar dourado da Quinta do Yoshi_Cat, na World Chain, na Base e na Robinhood Chain. · The golden nectar of Yoshi_Cat's farm.",
   "blurb": {
     "pt": "Das cepas da Quinta de Setúbal nasce o néctar mais dourado da World Chain. Junta-te ao bando do Yoshi_Cat, enche o copo e brinda ao melhor Moscatel do mercado.",
     "en": "From the vines of the Setúbal farm comes the most golden nectar on World Chain. Join Yoshi_Cat's gang, fill your glass and toast the finest Moscatel on the market."
@@ -109,6 +109,17 @@
       "chart_url": ""
     },
     {
+      "key": "base",
+      "label": "Base",
+      "contract": "0x9F852f2Df43224Ff74aC8C4697f9c319460468Ec",
+      "buy_url": "https://app.uniswap.org/swap?chain=base&inputCurrency=ETH&outputCurrency=0x9F852f2Df43224Ff74aC8C4697f9c319460468Ec",
+      "uniswap_url": "https://app.uniswap.org/explore/tokens/base/0x9F852f2Df43224Ff74aC8C4697f9c319460468Ec",
+      "uniswap_label": "token",
+      "chart_url": "https://un.defined.fi/base/0x749af396f2ac810bdad53637fc637f2a5e23feb08d69c1c898ce3877d2a8f0c0?quoteToken=token1&cache=e20ba",
+      "explorer_url": "https://basescan.org/token/0x9F852f2Df43224Ff74aC8C4697f9c319460468Ec",
+      "explorer_name": "Basescan"
+    },
+    {
       "key": "robinhood",
       "label": "Robinhood Chain",
       "dex": "Noxa",
@@ -116,7 +127,7 @@
       "buy_url": "https://noxa.io/robinhood/token/0xef9ab4ea07335303e7da81fd8b2e4fb278ef722c",
       "info_url": "https://noxa.io/robinhood/token/0xef9ab4ea07335303e7da81fd8b2e4fb278ef722c",
       "info_name": "Noxa",
-      "chart_url": "",
+      "chart_url": "https://un.defined.fi/robinhood/0xcc06c69f3388f86989cfedd20a58b2e369c05e98?quoteToken=token1&cache=d32f5",
       "explorer_url": "https://robinhoodchain.blockscout.com/address/0xef9ab4ea07335303e7da81fd8b2e4fb278ef722c",
       "explorer_name": "Blockscout"
     }
